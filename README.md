@@ -44,6 +44,8 @@ The system allows students to submit their personal information and store their 
 - index.html
 - ProfileServlet.java
 - ProfileBean.java
+
+
 - DBConnection.java
 - profile.jsp
 - viewProfiles.jsp
